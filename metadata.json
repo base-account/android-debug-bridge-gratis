@@ -1,0 +1,6 @@
+{
+  "name": "ADB Console",
+  "description": "Console web WebUSB per connettere dispositivi Android e inviare comandi ADB in tempo reale dal terminale del browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
